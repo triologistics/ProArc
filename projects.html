@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Architecture Projects in Ajman — Proarc Selected Work</title>
+  <meta name="description" content="Schools, homes, malls and offices across the Emirates — selected work by Proarc." />
+  <link rel="icon" href="images/ui/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <a href="index.html" class="logo" aria-label="Proarc home">
+      <img class="logo-white" src="images/ui/logo-mark-white.webp" alt="Proarc" />
+      <img class="logo-black" src="images/ui/logo-mark-black.webp" alt="" aria-hidden="true" />
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a aria-current="page" href="projects.html">Work</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="nav-cta">Let's talk</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+    <main id="main">
+    <section class="page-hero">
+      <img src="images/projects/edu-cityuniversity-lg.webp" alt="" />
+      <div class="container">
+        <p class="eyebrow">Selected work</p>
+        <h1>Schools, homes, malls and offices <em>across the Emirates.</em></h1>
+        <p>Forty-plus buildings drawn, engineered and delivered from one Ajman office.</p>
+      </div>
+      <span class="credit">City University, Al Tallah</span>
+    </section>
+
+    <section class="section tight">
+      <div class="container">
+        <div class="toolbar">
+          <div class="filters" role="tablist" aria-label="Filter projects" id="filters"></div>
+          <input class="search" type="search" id="search" placeholder="Search name, district or type — try “Mall”" aria-label="Search projects" />
+        </div>
+        <p class="result-count" id="count"></p>
+        <div class="projects" id="grid"></div>
+        <p class="empty" id="empty">No projects match that search.</p>
+      </div>
+    </section>
+
+    <section class="section dark tight">
+      <div class="container">
+        <p class="section-label">Where Proarc has built</p>
+        <h2 class="section-title">Living space, in Ajman <em>and around it.</em></h2>
+        <ul class="expertise" style="margin-top:44px">
+          <li>Al Jurf</li><li>Al Tallah</li><li>Al Zorah</li><li>Aamra</li><li>Emirates City</li>
+          <li>Aalia</li><li>Al Khor</li><li>Hamidiya</li><li>Marina &amp; Creek</li><li>Rashdiya</li>
+          <li>Umm Al Quwain</li><li>Mushairif</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <img src="images/projects/souksalah-lg.webp" alt="" loading="lazy" />
+      <div class="container">
+        <h2 class="cta-title">Have a project in mind? <em>Let's talk.</em></h2>
+        <a href="contact.html" class="btn btn-light">Contact the studio <span class="arr">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo"><img src="images/ui/logo-mark-white.webp" alt="Proarc" /></a>
+        <p>The buildings a city grows up in. Architecture, engineering and project management from one Ajman office.</p>
+      </div>
+      <nav aria-label="Footer"><h4>Studio</h4><a href="index.html">Home</a><a href="projects.html">Work</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+      <nav aria-label="Social"><h4>Follow</h4><a href="https://www.instagram.com/proarchitects/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/proarcarchitects/" target="_blank" rel="noopener">Facebook</a><a href="https://maps.app.goo.gl/FdoHoaBhLZnTUcM76" target="_blank" rel="noopener">Directions</a></nav>
+      <div class="f-contact"><h4>Contact</h4><a href="tel:+97167446633">+971 6 744 6633</a><a href="mailto:info@proarc.ae">info@proarc.ae</a><span>R Holding Building, Office 310<br />Sheikh Khalifa Bin Zayed Rd, Ajman</span></div>
+    </div>
+    <div class="container footer-base"><span>© <span id="year">2026</span> Proarc</span><a href="#main">Back to top ↑</a></div>
+  </footer>
+
+  <script src="js/projects-data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    (() => {
+      const grid = document.getElementById("grid");
+      const filtersEl = document.getElementById("filters");
+      const search = document.getElementById("search");
+      const count = document.getElementById("count");
+      const empty = document.getElementById("empty");
+
+      grid.innerHTML = PROJECTS.map(p => projectCard(p, "reveal")).join("");
+      const cards = [...grid.children];
+
+      const tabs = [["all", "All", PROJECTS.length],
+        ...Object.entries(CATEGORIES).map(([k, c]) => [k, c.label, PROJECTS.filter(p => p.cat === k).length])];
+      filtersEl.innerHTML = tabs.map(([k, l, n]) =>
+        `<button class="filter" role="tab" data-filter="${k}">${l}<sup>${n}</sup></button>`).join("");
+
+      let cat = new URLSearchParams(location.search).get("cat");
+      if (!CATEGORIES[cat]) cat = "all";
+
+      const apply = () => {
+        const q = search.value.trim().toLowerCase();
+        let shown = 0;
+        cards.forEach((card, i) => {
+          const p = PROJECTS[i];
+          const hay = `${p.name} ${p.area} ${CATEGORIES[p.cat].type} ${CATEGORIES[p.cat].label}`.toLowerCase();
+          const ok = (cat === "all" || p.cat === cat) && (!q || hay.includes(q));
+          card.style.display = ok ? "" : "none";
+          if (ok) shown++;
+        });
+        filtersEl.querySelectorAll(".filter").forEach(b => {
+          const on = b.dataset.filter === cat;
+          b.classList.toggle("active", on);
+          b.setAttribute("aria-selected", on);
+        });
+        count.textContent = `Showing ${shown} of ${PROJECTS.length} projects`;
+        empty.style.display = shown ? "none" : "block";
+      };
+
+      filtersEl.addEventListener("click", e => {
+        const b = e.target.closest(".filter");
+        if (!b) return;
+        cat = b.dataset.filter;
+        history.replaceState(null, "", cat === "all" ? "projects.html" : `projects.html?cat=${cat}`);
+        apply();
+      });
+      search.addEventListener("input", apply);
+      apply();
+      observeReveal();
+    })();
+  </script>
+</body>
+</html>

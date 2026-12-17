@@ -1,0 +1,1625 @@
+{
+ "categories": {
+  "learns": {
+   "label": "Schools",
+   "word": "Learns",
+   "type": "School"
+  },
+  "shops": {
+   "label": "Malls & shops",
+   "word": "Shops",
+   "type": "Retail"
+  },
+  "works": {
+   "label": "Offices",
+   "word": "Works",
+   "type": "Office"
+  },
+  "lives": {
+   "label": "Residences",
+   "word": "Lives",
+   "type": "Residence"
+  },
+  "prays": {
+   "label": "Mosques",
+   "word": "And prays",
+   "type": "Mosque"
+  }
+ },
+ "projects": [
+  {
+   "slug": "habitatschool",
+   "name": "Habitat School",
+   "area": "Al Jurf",
+   "cat": "learns",
+   "viz": false,
+   "thumb": "images/projects/habitatschool.webp",
+   "place": "Al Jurf, Ajman",
+   "hero": "images/projects/habitatschool/hero.webp",
+   "statement": "Habitat Private School is a private school situated in the Al Jurf area of Ajman.",
+   "prose": [
+    "This school teaches its students pedagogy, technology along with the possibilities of space thereby introducing a new method of learning experience for them. Set on 40,469 sqm of land and including an organic farm with a greenhouse, students can actively interact and learn about nature, plants and farming. The structure features neutral color tones and is reflective of its exterior environment. The projected volumes create an interesting façade on the exterior."
+   ],
+   "facts": [
+    {
+     "label": "Client",
+     "value": "Sheikh Humaid bin rashid al nuaimi"
+    },
+    {
+     "label": "Location",
+     "value": "Al Jurf, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.40037406888924%2C55.48518837913967"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/habitatschool/gallery-02.webp",
+     "alt": "Habitat School, Al Jurf — main entrance signage framed by palm trees"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "cityschool",
+   "name": "City School",
+   "area": "Al Tallah",
+   "cat": "learns",
+   "viz": false,
+   "thumb": "images/projects/cityschool.webp",
+   "place": "Al Tallah, Ajman",
+   "hero": "images/projects/cityschool/hero.webp",
+   "statement": "Delivered in two phases for R Education and Academic Development (READ) — the first phase completed in 2017, the second phase in 2019 — City School in Al Tallah grew into a 244-classroom campus with an unapologetically saturated color palette. Panels in orange, violet, blue, and grey break the façade into distinct blocks rather than one continuous elevation, while a dramatic tensile shade structure sails over the central turf area, its sculpted canopy framing the entrance walkway below. Proarc managed both phases in full, from concept through to site completion.",
+   "prose": [],
+   "facts": [
+    {
+     "label": "Client",
+     "value": "READ (R Education and Academic Development)"
+    },
+    {
+     "label": "Location",
+     "value": "Al Tallah, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.36506816633473%2C55.50743046601985"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/cityschool/gallery-03.webp",
+     "alt": "City School — purple and orange school facade with entrance gate"
+    },
+    {
+     "src": "images/projects/cityschool/gallery-04.webp",
+     "alt": "City School — purple and orange school facade with entrance gate and school buses"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "edu-crownbritish",
+   "name": "Crown British School",
+   "area": "Humaideya 2",
+   "cat": "learns",
+   "viz": false,
+   "thumb": "images/projects/edu-crownbritish.webp",
+   "place": "Humaideya 2, Ajman",
+   "hero": "images/projects/edu-crownbritish/hero.webp",
+   "statement": "Completed in 2021 in Al Hamidiya 2, Ajman, Crown British School stands out with a bold, playful architectural identity. Bands of teal, grey, and yellow wrap the building's three-story massing, punctuated by a perforated aluminum screen panel that marks the entrance and lends the façade a distinctive, considered character. Across the grounds, a network of fabric shade canopies covers the play areas, unifying the outdoor spaces visually with the building. The campus houses 57 classrooms across its three levels, split between KG, primary, and separate boys' and girls' wings. Proarc's scope covered the project end to end — concept design, detailed architectural drawings, statutory approvals, and hands-on site supervision through to completion.",
+   "prose": [],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Humaideya 2, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.3991965135342%2C55.49249686734158"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/edu-crownbritish/gallery-02.webp",
+     "alt": "Crown British School — turquoise and yellow school facade with shade sails"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "edu-cityamerican",
+   "name": "City American School",
+   "area": "Al Tallah",
+   "cat": "learns",
+   "viz": false,
+   "thumb": "images/projects/edu-cityamerican.webp",
+   "place": "Al Tallah, Ajman",
+   "hero": "images/projects/edu-cityamerican/hero.webp",
+   "statement": "Developed for R Education & Academic Development (READ), City American School brings a bold, color-banded façade to Tallah 2, completed in 2020. Unlike most schools, the campus forgoes a compound wall altogether, opening directly onto its surroundings and giving it a welcoming, community-facing street presence. Arrival is marked by an entrance plaza and flagpole forecourt, setting the tone before opening into a functional, education-focused layout built around 60 classrooms designed to support a growing student body. Proarc carried the project from concept through schematic and detailed design, handling authority approvals and tendering alongside on-site supervision through to completion.",
+   "prose": [],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Al Tallah, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.3637328172108%2C55.50385106358369"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/edu-cityamerican/gallery-02.webp",
+     "alt": "City American School — covered courtyard with tensile fabric canopy over the sports court"
+    },
+    {
+     "src": "images/projects/edu-cityamerican/gallery-03.webp",
+     "alt": "City American School — interior assembly hall with rows of seating"
+    },
+    {
+     "src": "images/projects/edu-cityamerican/gallery-04.webp",
+     "alt": "City American School — double-height atrium lobby with reception desk"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "edu-woodlemparkhamidiya",
+   "name": "Woodlem Park School, Hamidiya",
+   "area": "Hamidiya",
+   "cat": "learns",
+   "viz": false,
+   "thumb": "images/projects/edu-woodlemparkhamidiya.webp",
+   "place": "Hamidiya, Ajman",
+   "hero": "images/projects/edu-woodlemparkhamidiya/hero.webp",
+   "statement": "A full-height glazed entry portal announces Woodlem Park School, Hamidiya, flooding the interior with daylight while establishing a bold geometric identity at the main entrance. Located in Mohammed Bin Zayed 1, Ajman, the campus was completed in 2021. A layered system of aluminum louvers in bright yellow, cobalt blue, and crisp white wraps the classroom wings, adding vibrant contrast against the warm neutral paneling beyond. A football field headlines the outdoor grounds, alongside separate play areas for boys, girls, and primary students. With 136 state-of-the-art classrooms built to meet high-capacity academic demands, the project was carried through a fully integrated design and build process, from initial concept to final handover.",
+   "prose": [],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Hamidiya, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.38454119161837%2C55.52960729283937"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/edu-woodlemparkhamidiya/gallery-02.webp",
+     "alt": "Woodlem Park School, Hamidiya — corner entrance with glazed facade and landscaped forecourt"
+    },
+    {
+     "src": "images/projects/edu-woodlemparkhamidiya/gallery-03.webp",
+     "alt": "Woodlem Park School, Hamidiya — symmetrical main entrance with flagpole and forecourt"
+    },
+    {
+     "src": "images/projects/edu-woodlemparkhamidiya/gallery-04.webp",
+     "alt": "Woodlem Park School, Hamidiya — roadside view of the colour-striped facade"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "edu-northgatebritish",
+   "name": "North Gate British School",
+   "area": "Humaideya 2",
+   "cat": "learns",
+   "viz": false,
+   "thumb": "images/projects/edu-northgatebritish.webp",
+   "place": "Humaideya 2, Ajman",
+   "hero": "images/projects/edu-northgatebritish/hero.webp",
+   "statement": "North Gate British School is conceived as a contemporary educational campus where architecture, landscape, and sports facilities come together to create a dynamic setting for learning and student life. The design combines clean geometric forms, warm brick-toned façades, expansive glazing, and expressive metal jallies, adding texture, shade, and visual character to the building elevations. Lush greenery is incorporated throughout the campus, creating a softer and more inviting relationship between the built and outdoor spaces. A full-size football pitch with an integrated running track forms a key part of the campus, promoting an active and well-rounded educational environment. Proarc's services covered the project from Concept Design through Site Supervision.",
+   "prose": [],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Humaideya 2, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.4175424979397%2C55.52961169557673"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/edu-northgatebritish/gallery-02.webp",
+     "alt": "North Gate British School — double-height reception lobby with seating area"
+    },
+    {
+     "src": "images/projects/edu-northgatebritish/gallery-03.webp",
+     "alt": "North Gate British School — atrium interior viewed from the upper-floor balcony"
+    },
+    {
+     "src": "images/projects/edu-northgatebritish/gallery-04.webp",
+     "alt": "North Gate British School — street-facing facade with entrance signage at dusk"
+    },
+    {
+     "src": "images/projects/edu-northgatebritish/gallery-05.webp",
+     "alt": "North Gate British School — corner view of the perforated screen facade with planted boundary wall"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "edu-metropolitan",
+   "name": "Metropolitan School",
+   "area": "Humaideya 2",
+   "cat": "learns",
+   "viz": false,
+   "thumb": "images/projects/edu-metropolitan.webp",
+   "place": "Humaideya 2, Ajman",
+   "hero": "images/projects/edu-metropolitan/hero.webp",
+   "statement": "Metropolitan International Indian Private School was completed in 2023 to anchor Al Hamidiya with a confident, large-scale academic presence. Set within a restrained composition of warm stucco tones and deep-set window openings running the length of the building, it houses around 135 fully equipped classrooms. The campus is organized around a vast central courtyard shared between the primary play area and football pitch, with a 10x25m swimming pool positioned between the segregated boys' and girls' wings, each with its own dedicated play area. Proarc's involvement spanned the full project lifecycle, from concept design through statutory approvals, on-site supervision, and final handover.",
+   "prose": [],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Humaideya 2, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.41575790025114%2C55.52931909776009"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/edu-metropolitan/gallery-02.webp",
+     "alt": "Metropolitan School — long street-facing facade with illuminated signage at dusk"
+    },
+    {
+     "src": "images/projects/edu-metropolitan/gallery-03.webp",
+     "alt": "Metropolitan School — long street-facing facade at sunset"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "edu-habitataltallah",
+   "name": "Habitat School, Al Tallah",
+   "area": "Al Tallah",
+   "cat": "learns",
+   "viz": false,
+   "thumb": "images/projects/edu-habitataltallah.webp",
+   "place": "Al Tallah, Ajman",
+   "hero": "images/projects/edu-habitataltallah/hero.webp",
+   "statement": "Habitat School – Al Tallah is a contemporary educational campus designed to provide a vibrant, welcoming, and functional environment for learning. Completed in 2018 for Habitat Schools, the project accommodates 74 classrooms and features a distinctive architectural language of articulated volumes, warm earthy tones, expansive glazing, and carefully integrated landscape elements. The design creates a strong sense of identity while balancing functionality, safety, natural light, and efficient circulation. Proarc's comprehensive scope included Concept Design, Schematic Design, Detailed Design, Authority Approvals, Tendering, and Site Supervision, ensuring design continuity from conception through completion.",
+   "prose": [],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Al Tallah, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.36816984493751%2C55.50002836343613"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/edu-habitataltallah/gallery-02.webp",
+     "alt": "Habitat School, Al Tallah — exterior with basketball court and entrance tower"
+    },
+    {
+     "src": "images/projects/edu-habitataltallah/gallery-03.webp",
+     "alt": "Habitat School, Al Tallah — double-height reception lobby with service counters"
+    },
+    {
+     "src": "images/projects/edu-habitataltallah/gallery-04.webp",
+     "alt": "Habitat School, Al Tallah — main entrance beneath the steel trellis canopy"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "edu-ajmanamerican",
+   "name": "Ajman American School",
+   "area": "Jurf",
+   "cat": "learns",
+   "viz": false,
+   "thumb": "images/projects/edu-ajmanamerican.webp",
+   "place": "Jurf, Ajman",
+   "hero": "images/projects/edu-ajmanamerican/hero.webp",
+   "statement": "Located in Jurf and completed in 2017, Ajman American School reads as a composition of interlocking blocks rather than a single mass, its façade alternating between warm brick cladding and burnt-orange panel accents. Full-height glazing wraps the central volume, punctuated by cantilevered glass balconies that break up the otherwise solid brickwork. The result is a compact, urban-feeling footprint housing 58 classrooms, taken by Proarc from concept through to site completion, including design development, approvals, and construction supervision.",
+   "prose": [],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Jurf, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.41729782274196%2C55.50326852686781"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/edu-ajmanamerican/gallery-02.webp",
+     "alt": "Ajman American School — street-facing facade with brick accent columns"
+    },
+    {
+     "src": "images/projects/edu-ajmanamerican/gallery-03.webp",
+     "alt": "Ajman American School — shaded courtyard between classroom wings"
+    },
+    {
+     "src": "images/projects/edu-ajmanamerican/gallery-04.webp",
+     "alt": "Ajman American School — glazed facade over the covered playground entrance"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "frontlineschool",
+   "name": "Frontline International School",
+   "area": "Al Tallah",
+   "cat": "learns",
+   "viz": false,
+   "thumb": "images/projects/frontlineschool.webp",
+   "place": "Al Tallah, Ajman",
+   "hero": "images/projects/frontlineschool/hero.webp",
+   "statement": "Frontline School takes a different architectural direction from the rest of the portfolio, drawing on traditional Gulf motifs rather than a contemporary palette. Domed rooftop pavilions sit above horseshoe arches, decorative perforated screen panels, and pergolas, all rendered in warm terracotta and cream tones. Ornate wrought-iron gates and a symmetrical entrance sequence mark the arrival experience. Built for Frontline International Ltd in Al Tallah 2 and completed in 2017, the school houses 80 classrooms behind its heritage-inspired exterior. Proarc carried the project from concept through to site completion, overseeing design development and construction throughout.",
+   "prose": [],
+   "facts": [
+    {
+     "label": "Client",
+     "value": "Frontline Int. Ltd."
+    },
+    {
+     "label": "Location",
+     "value": "Al Tallah, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.3717653410994%2C55.50513198999471"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/frontlineschool/gallery-03.webp",
+     "alt": "Frontline International School — symmetrical main entrance with arcaded colonnade and perforated domes"
+    },
+    {
+     "src": "images/projects/frontlineschool/gallery-04.webp",
+     "alt": "Frontline International School — courtyard elevation overlooking the artificial-turf playground"
+    },
+    {
+     "src": "images/projects/frontlineschool/gallery-01.webp",
+     "alt": "Frontline International School — rendered facade with perforated domes and arcaded entrance"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "edu-delhiprivate",
+   "name": "Delhi Private School",
+   "area": "Al Tallah",
+   "cat": "learns",
+   "viz": false,
+   "thumb": "images/projects/edu-delhiprivate.webp",
+   "place": "Al Tallah, Ajman",
+   "hero": "images/projects/edu-delhiprivate/hero.webp",
+   "statement": "A curved rotunda entrance anchors Delhi Private School, capped by a golden dome and framed by tall white columns and pilasters in a distinctly neoclassical register. Ochre and white alternate across the façade in a symmetrical rhythm, with rows of tall arched windows and decorative cornice mouldings running its length, while smaller corner turrets with pitched red-tiled roofs punctuate the roofline at intervals, echoing the grandeur of the entrance from a distance. The 144-classroom campus was completed in 2018 for PACE Education Group in Al Tallah 2, with Proarc managing design and construction from concept to completion.",
+   "prose": [],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Al Tallah, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.36998100718257%2C55.50633502901777"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/edu-delhiprivate/gallery-02.webp",
+     "alt": "Delhi Private School — domed entrance rotunda with colonnaded facade"
+    },
+    {
+     "src": "images/projects/edu-delhiprivate/gallery-03.webp",
+     "alt": "Delhi Private School — street-facing facade with gated entrance and boundary wall"
+    },
+    {
+     "src": "images/projects/edu-delhiprivate/gallery-04.webp",
+     "alt": "Delhi Private School — domed central entrance rotunda at dusk"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "edu-cityuniversity",
+   "name": "City University",
+   "area": "Al Tallah",
+   "cat": "learns",
+   "viz": false,
+   "thumb": "images/projects/edu-cityuniversity.webp",
+   "place": "Al Tallah, Ajman",
+   "hero": "images/projects/edu-cityuniversity/hero.webp",
+   "statement": "Located at the junction of Sheikh Ammar Road and Sheikh Mohammed bin Zayed road, Ajman.",
+   "prose": [
+    "Built in seven phases, this massive university campus is spread across an area of 1miliion square feet accommodating 11,000 students. The university consists of the state of the art auditorium, indoor play, swimming pool along with staff and student accommodation facilities, to be built in the later phases. Set over 3 floors, this purpose built educational facility will be built to house approximately 11,000 students from all fields of study and be a safe hub of learning and personal growth for them. Aesthetically engaging, regular geometric forms are utilized to create balance and convey a sense of effortless grace along the exterior façade of the project. The exterior wall mimics exposed concrete panels which gives the overall built form a raw, rustic edge to it. The structure features neutral color tones and is reflective of its exterior environment. The use of natural lighting is abundant throughout the premises and strategically placed large openings provide ample light into the classrooms. Ample parking is provided on the ground and basement levels for ease of access."
+   ],
+   "facts": [
+    {
+     "label": "Client",
+     "value": "READ (R Education and Academic Development)"
+    },
+    {
+     "label": "Location",
+     "value": "Al Tallah, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.36462537537602%2C55.51120228070418"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/edu-cityuniversity/gallery-02.webp",
+     "alt": "City University — street-facing facade with colonnaded walkway"
+    },
+    {
+     "src": "images/projects/edu-cityuniversity/gallery-03.webp",
+     "alt": "City University — entrance plaza with glazed facade and #CUCA signage"
+    },
+    {
+     "src": "images/projects/edu-cityuniversity/gallery-04.webp",
+     "alt": "City University — campus entrance drive and vehicle barrier"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "edu-woodlemparkaljurf",
+   "name": "Woodlem Park School, Al Jurf",
+   "area": "Al Jurf",
+   "cat": "learns",
+   "viz": false,
+   "thumb": "images/projects/edu-woodlemparkaljurf.webp",
+   "place": "Al Jurf, Ajman",
+   "hero": "images/projects/edu-woodlemparkaljurf/hero.webp",
+   "statement": "As the founding campus of Woodlem Education, Woodlem Park School, Al Jurf was completed in 2017 and today houses 146 classrooms, with Proarc delivering the project from concept through to site completion. Architecturally, a sharply angled canopy cantilevers out over the entrance, giving the arrival sequence a distinct gesture beneath the school's signage, while white volumes alternate with blocks of burnt orange across the façade, framing tall glazed bays that run its length. At ground level, decorative green perforated gates and railings echo the school's branding, and tensile shade sails stretch along the frontage to soften the entrance approach.",
+   "prose": [],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Al Jurf, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.42360196911503%2C55.54975143114577"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/edu-woodlemparkaljurf/gallery-02.webp",
+     "alt": "Woodlem Park School, Al Jurf — main entrance beneath the curved canopy with signage"
+    },
+    {
+     "src": "images/projects/edu-woodlemparkaljurf/gallery-03.webp",
+     "alt": "Woodlem Park School, Al Jurf — street-facing facade with shade sails and palm-lined boundary"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "souksalah",
+   "name": "Souk Salah",
+   "area": "Al Nakhil",
+   "cat": "shops",
+   "viz": false,
+   "thumb": "images/projects/souksalah.webp",
+   "place": "Al Nakhil, Ajman",
+   "hero": "images/projects/souksalah/hero.webp",
+   "statement": "The recently expanded and refurbished Souk Salah adopts the traditional Arab architecture using wooden finish concrete columns and palm leaf ceiling to give a charming ambience with a blend of past and present.",
+   "prose": [
+    "The souq is part of a heritage path leading from the Corniche to Ajman Museum. This busy commercial centre known for its traditional-styled buildings make it an ideal shopping stop for all local products and tailoring. The finer elements like the lighting, furniture and flooring add to the setting of this covered space taking you back to the enchanting old Arab souks, which was popular during that time."
+   ],
+   "facts": [
+    {
+     "label": "Client",
+     "value": "Ajman Municipality"
+    },
+    {
+     "label": "Location",
+     "value": "Al Nakhil, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.41382869129223%2C55.44371183800405"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/souksalah/gallery-03.webp",
+     "alt": "Souk Salah — traditional arcade interior with wooden lattice ceiling and tailor shopfronts"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "citylifekhor",
+   "name": "City Life, Al Khor",
+   "area": "Al Khor",
+   "cat": "shops",
+   "viz": false,
+   "thumb": "images/projects/citylifekhor.webp",
+   "place": "Al Khor, Ajman",
+   "hero": "images/projects/citylifekhor/hero.webp",
+   "statement": "City Life, is located adjacent to the local fish market and overlooking the Ajman Creek.",
+   "prose": [
+    "This G+1 shopping mall caters to the public, equipped with many retail stores and a supermarket. Monotonous use of materials and proportions, makes for an overall simplistic design with many overlapping volumes, to create an interesting play of spaces. The shopping mall faces the creek on one side where dining and seating facilities are provided to enjoy the view during the evenings. Ground parking spaces are given in the front and side of the mall which is the connected through a service road via the main road."
+   ],
+   "facts": [
+    {
+     "label": "Client",
+     "value": "R select"
+    },
+    {
+     "label": "Location",
+     "value": "Al Khor, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.3986084420494%2C55.45420606593643"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/citylifekhor/gallery-01.webp",
+     "alt": "City Life, Al Khor — low-angle view of the glazed corner facade at sunset"
+    },
+    {
+     "src": "images/projects/citylifekhor/gallery-02.webp",
+     "alt": "City Life, Al Khor — glazed waterfront facade overlooking Ajman Creek"
+    },
+    {
+     "src": "images/projects/citylifekhor/gallery-03.webp",
+     "alt": "City Life, Al Khor — exterior view from the creek shoreline at sunset"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "citymalluaq",
+   "name": "City Mall, Umm Al Quwain",
+   "area": "Umm Al Quwain",
+   "cat": "shops",
+   "viz": false,
+   "thumb": "images/projects/citymalluaq.webp",
+   "place": "Umm Al Quwain",
+   "hero": "images/projects/citymalluaq/hero.webp",
+   "statement": "City Life Mall has the reputation of the very first shopping mall ever built in Umm-Al-Quwain, U.A.E.",
+   "prose": [
+    "The ground with mezzanine mall is equipped with a supermarket at the center and surrounded with several retails shops that further opens out to outdoor cafes, with exterior seating facilities along the edge. Several, colorful, eye-catching volumes interlock with each other to create a contemporary design all on a grand architectural scale. The two primary entrance portals are projected volumes with a metal canopy suspended with steel rods which leads to the main circulation spine, perpendicular to the entry. The spine connects the supermarket to the shops along the periphery. The overall façade is divided hierarchically into volumes that visually defines the functions. Ground parking spaces are given in the front and back of the mall which is the connected through a service road via the main road."
+   ],
+   "facts": [
+    {
+     "label": "Client",
+     "value": "Sheikh Ahmed Bin Khalid Al Mullah"
+    },
+    {
+     "label": "Location",
+     "value": "Umm Al Quwain",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.50466703070571%2C55.59601554602094"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/citymalluaq/gallery-02.webp",
+     "alt": "City Mall, Umm Al Quwain — angular facade in orange and ochre tones"
+    },
+    {
+     "src": "images/projects/citymalluaq/gallery-03.webp",
+     "alt": "City Mall, Umm Al Quwain — angular facade in copper and ochre tones"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "citylifejurf",
+   "name": "City Life Mall, Jurf",
+   "area": "Al Jurf",
+   "cat": "shops",
+   "viz": false,
+   "thumb": "images/projects/citylifejurf.webp",
+   "place": "Al Jurf, Ajman",
+   "hero": "images/projects/citylifejurf/hero.webp",
+   "statement": "City Life Mall located in 1,2, 3 Ajman, is a community mall that primarily caters to the residents of that area.",
+   "prose": [
+    "This ground structure mall is equipped with a supermarket at the center and surrounded with several retails shops that further opens out to outdoor cafes, with exterior seating facilities along the edge. The primary entrance portal is a glass cube enclosed within rectilinear frames, which leads to a linear, main circulation spine that connects the supermarket to the shops along the periphery. The overall façade is divided hierarchically into volumes that visually defines the functions. Ground parking spaces are given in the front and back of the mall which is the connected through a service road via the main road."
+   ],
+   "facts": [
+    {
+     "label": "Client",
+     "value": "R. select"
+    },
+    {
+     "label": "Location",
+     "value": "Al Jurf, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.41564042703841%2C55.50367666055925"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/citylifejurf/gallery-02.webp",
+     "alt": "City Life Mall, Al Jurf — corner entrance with cafe terraces and hypermarket signage"
+    },
+    {
+     "src": "images/projects/citylifejurf/gallery-03.webp",
+     "alt": "City Life Mall, Al Jurf — interior shopping concourse with storefronts"
+    },
+    {
+     "src": "images/projects/citylifejurf/gallery-04.webp",
+     "alt": "City Life Mall, Al Jurf — exterior cafe terrace and entrance"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "marksavealtallah",
+   "name": "Mark & Save, Al Tallah",
+   "area": "Al Tallah",
+   "cat": "shops",
+   "viz": false,
+   "thumb": "images/projects/marksavealtallah.webp",
+   "place": "Al Tallah, Ajman",
+   "hero": "images/projects/marksavealtallah/hero.webp",
+   "statement": "Rising as a hallmark of architectural vision and structural grace, Mark and Save emerges across three strategic landscapes in Ajman, redefining the city’s retail horizon.",
+   "prose": [],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Al Tallah, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.37332352941159%2C55.50559946473768"
+    },
+    {
+     "label": "Configuration",
+     "value": "Ground + First + 2 Parking + Roof"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/marksavealtallah/gallery-02.webp",
+     "alt": "Mark & Save, Al Tallah — hypermarket facade with \"Opening Soon\" banner"
+    },
+    {
+     "src": "images/projects/marksavealtallah/gallery-03.webp",
+     "alt": "Mark & Save, Al Tallah — street-facing hypermarket facade with opening-soon banner"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "royalfurniture",
+   "name": "Royal Furniture",
+   "area": "Al Jurf",
+   "cat": "shops",
+   "viz": false,
+   "thumb": "images/projects/royalfurniture.webp",
+   "place": "Al Jurf, Ajman",
+   "hero": "images/projects/royalfurniture/hero.webp",
+   "statement": "Spanning a palatial 4,000 square meters of architectural grace, the Royal Furniture showroom stands as a luminous beacon of interior inspiration.",
+   "prose": [
+    "This sophisticated Ground plus First Floor masterpiece is a symphony of light and space, designed to showcase the finest artistry in home décor across two expansive levels. Every corner of the gallery reflects a commitment to aesthetic excellence, offering a grand, multi-story journey through elegance and comfort. From its commanding street presence to its meticulously curated interiors, the project serves as a premier destination where visionary design meets the pinnacle of luxury living."
+   ],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Al Jurf, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.42903467665212%2C55.51794031251373"
+    },
+    {
+     "label": "Configuration",
+     "value": "Ground + First Floor"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/royalfurniture/gallery-02.webp",
+     "alt": "Royal Furniture — showroom facade with year-end sale signage"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "marksaverashdiya",
+   "name": "Mark & Save, Rashdiya",
+   "area": "Rashdiya",
+   "cat": "shops",
+   "viz": false,
+   "thumb": "images/projects/marksaverashdiya.webp",
+   "place": "Rashdiya, Ajman",
+   "hero": "images/projects/marksaverashdiya/hero.webp",
+   "statement": "Rising as a hallmark of architectural vision and structural grace, Mark and Save emerges across three strategic landscapes in Ajman, redefining the city’s retail horizon.",
+   "prose": [],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Rashdiya, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.3996946086771%2C55.43900448162375"
+    },
+    {
+     "label": "Configuration",
+     "value": "Ground + First + 2 Parking + Roof"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/marksaverashdiya/gallery-02.webp",
+     "alt": "Mark & Save, Rashdiya — superstore entrance facade with signage at dusk"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "marksavealjurf",
+   "name": "Mark & Save, Al Jurf",
+   "area": "Al Jurf",
+   "cat": "shops",
+   "viz": false,
+   "thumb": "images/projects/marksavealjurf.webp",
+   "place": "Al Jurf, Ajman",
+   "hero": "images/projects/marksavealjurf/hero.webp",
+   "statement": "Rising as a hallmark of architectural vision and structural grace, Mark and Save emerges across three strategic landscapes in Ajman, redefining the city’s retail horizon.",
+   "prose": [],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Al Jurf, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.42934564467145%2C55.51726285087101"
+    },
+    {
+     "label": "Configuration",
+     "value": "Ground + First + 2 Parking + Roof"
+    }
+   ],
+   "gallery": [],
+   "note": ""
+  },
+  {
+   "slug": "carsouq",
+   "name": "Car Souq",
+   "area": "Bahya",
+   "cat": "shops",
+   "viz": false,
+   "thumb": "images/projects/carsouq.webp",
+   "place": "Bahya, Ajman",
+   "hero": "images/projects/carsouq/hero.webp",
+   "statement": "Nestled at the intersection of innovation and ambition, this premier Car Souq serves as a majestic theater for the automotive world, housing an elite collection of more than 50 professional showrooms across a sprawling 21,000 square-meter landscape.",
+   "prose": [
+    "It is a meticulously crafted ecosystem where the prestige of world-class retail meets the precision of essential on-site services, weaving together a seamless tapestry of convenience for dealers and enthusiasts alike. Designed with a visionary focus on fluid efficiency, the project transcends the traditional marketplace to become a sophisticated automotive sanctuary of grand proportions. Every architectural detail within this comprehensive hub has been polished to perfection, establishing it as the definitive landmark for the industry in Ajman, a place where the passion for the road finds its true home."
+   ],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Bahya, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.41425746268949%2C55.56378578946353"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/carsouq/gallery-04.webp",
+     "alt": "Car Souq — rendered aerial view of the canopied vehicle display lots and retail units"
+    },
+    {
+     "src": "images/projects/carsouq/gallery-02.webp",
+     "alt": "Car Souq — rows of vehicles under the steel canopy structure"
+    },
+    {
+     "src": "images/projects/carsouq/gallery-03.webp",
+     "alt": "Car Souq — street view of the canopied vehicle display lots"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "homesrus",
+   "name": "Homes R Us",
+   "area": "Jurf, Industrial 1",
+   "cat": "shops",
+   "viz": false,
+   "thumb": "images/projects/homesrus.webp",
+   "place": "Jurf, Industrial 1, Ajman",
+   "hero": "images/projects/homesrus/hero.webp",
+   "statement": "Homes R Us Showroom, Ajman — Proarc delivered the design and approval documentation for this 5,986.6 m² G+M retail showroom in Jurf Industrial-1, developed for R Zoning LLC. The 16.41 m facade combines composite panel cladding, bold red signage, and an integrated full-height LED display with expansive ground-floor glazing, creating a striking retail presence that opens the showroom floors to the street. Now complete and operating as a fully functional Homes R Us branch, the project reflects Proarc's continued delivery of large-format commercial architecture across Ajman.",
+   "prose": [],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Jurf, Industrial 1, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.42870297927118%2C55.51889410712746"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/homesrus/gallery-02.webp",
+     "alt": "Homes R Us — storefront facade with sale banners under a stormy sky, Ajman"
+    },
+    {
+     "src": "images/projects/homesrus/gallery-03.webp",
+     "alt": "Homes R Us — showroom storefront with sale signage, Ajman"
+    },
+    {
+     "src": "images/projects/homesrus/gallery-04.webp",
+     "alt": "Homes R Us — roadside storefront under an overcast sky, Ajman"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "citylifealtallah",
+   "name": "City Life, Al Tallah",
+   "area": "Al Tallah",
+   "cat": "shops",
+   "viz": false,
+   "thumb": "images/projects/citylifealtallah.webp",
+   "place": "Al Tallah, Ajman",
+   "hero": "images/projects/citylifealtallah/hero.webp",
+   "statement": "City Life is located within the City University Campus in Al-Tallah, Ajman on Sheikh Mohammed Bin Zayed Road.",
+   "prose": [
+    "This G+1 shopping mall uses a plethora of material to make a well-integrated building with a simple form. The use of exposed concrete panels, corten steel texture finish, off white Portuguese limestone and Aluminum louvers explores the various materials along the elevation. The project planned with simple and understated forms, yet through the treatment of material colors succeed in transmitting with subtlety, the building's overall complexity. The complex includes many retail stores, a games center, food court, a hypermarket and ground parking spaces."
+   ],
+   "facts": [
+    {
+     "label": "Client",
+     "value": "R Select"
+    },
+    {
+     "label": "Location",
+     "value": "Al Tallah, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.36598004163714%2C55.51041807627472"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/citylifealtallah/gallery-02.webp",
+     "alt": "City Life, Al Tallah — corner view of the retail facade with Ajman Markets Cooperative Society signage"
+    },
+    {
+     "src": "images/projects/citylifealtallah/gallery-03.webp",
+     "alt": "City Life, Al Tallah — retail mall facade with storefront entrances"
+    },
+    {
+     "src": "images/projects/citylifealtallah/gallery-04.webp",
+     "alt": "City Life, Al Tallah — wide-angle view of the mall entrance and forecourt"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "ajmanbank",
+   "name": "Ajman Bank Headquarters",
+   "area": "Mushairif",
+   "cat": "works",
+   "viz": false,
+   "thumb": "images/projects/ajmanbank.webp",
+   "place": "Mushairif, Ajman",
+   "hero": "images/projects/ajmanbank/hero.webp",
+   "statement": "Ajman Bank headquarters is a G+M+7-storied iconic corporate complex located on Al-Ittihad Street adjacent to the Etisalat building.",
+   "prose": [
+    "This HQ is responsible for entire transactions across the globe. The buildings bold, striking, reflective inclined glass façade creates many interlocking shapes and volumes which transcends the simple need of generating workspaces to become an Urban landmark."
+   ],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Mushairif, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.39857880882788%2C55.47519762603939"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/ajmanbank/gallery-02.webp",
+     "alt": "Ajman Bank Headquarters — low-angle street view of the blue glass tower with signage"
+    },
+    {
+     "src": "images/projects/ajmanbank/gallery-03.webp",
+     "alt": "Ajman Bank Headquarters — blue glass curtain-wall facade viewed from street level at dusk"
+    },
+    {
+     "src": "images/projects/ajmanbank/gallery-04.webp",
+     "alt": "Ajman Bank Headquarters — ground-floor branch entrance and signage at dusk"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "blacksquare",
+   "name": "The Black Square",
+   "area": "Rashideya 1",
+   "cat": "works",
+   "viz": false,
+   "thumb": "images/projects/blacksquare.webp",
+   "place": "Rashideya 1, Ajman",
+   "hero": "images/projects/blacksquare/hero.webp",
+   "statement": "As its name suggest the Black square is a large cuboid located at the commercial center of Ajman.",
+   "prose": [
+    "This building has many store front restaurants and retail shops that open out into the main road. It also houses many main offices that function within the UAE, making it a landmark building in the city."
+   ],
+   "facts": [
+    {
+     "label": "Client",
+     "value": "R Holding"
+    },
+    {
+     "label": "Location",
+     "value": "Rashideya 1, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.38951766991022%2C55.46217037276683"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/blacksquare/gallery-02.webp",
+     "alt": "The Black Square — street view of the dark-cladded facade with tenant signage"
+    },
+    {
+     "src": "images/projects/blacksquare/gallery-04.webp",
+     "alt": "The Black Square — curved dark-cladded facade along the street at dusk"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "rholding",
+   "name": "R Holding Head Office",
+   "area": "Ajman",
+   "cat": "works",
+   "viz": false,
+   "thumb": "images/projects/rholding.jpg",
+   "place": "Mushairif, Ajman",
+   "hero": "images/projects/rholding/hero-2026.jpg",
+   "statement": "The R Holding Head Office is designed as a contemporary corporate landmark comprising G+M+3 floors with a rooftop helipad, creating a distinctive and prestigious identity. The architectural design features curved building forms, extensive floor-to-ceiling glazing, horizontal metallic bands, and elegant modern finishes. The building provides flexible and efficient office spaces, including executive offices, meeting rooms, boardrooms, collaborative areas, and supporting facilities. A landscaped entrance plaza, organized parking, and integrated pedestrian circulation enhance the arrival experience while complementing the architectural character. The project is expected to be completed by mid-2027, delivering a sophisticated, functional, and future-oriented headquarters environment for R Holding.",
+   "prose": [],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Mushairif, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.3977250508827%2C55.4737289081984"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/rholding/gallery-05.jpg",
+     "alt": "R Holding Head Office — rendered twilight view of the curved ribbon-glass facade"
+    },
+    {
+     "src": "images/projects/rholding/gallery-06.jpg",
+     "alt": "R Holding Head Office — rendered sculptural ribbon-glass facade and entrance plaza"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "seasidehills",
+   "name": "Seaside Hills Residence",
+   "area": "Al Zorah",
+   "cat": "lives",
+   "viz": false,
+   "thumb": "images/projects/seasidehills.webp",
+   "place": "Al Zorah, Ajman",
+   "hero": "images/projects/seasidehills/hero.webp",
+   "statement": "Seaside Hills Residence is a project located in the beachfront district of Al Zorah, which is part of the Emirate of Ajman.",
+   "prose": [
+    "Among the residences on offer in Seaside Hills are 1–3 bedroom apartments and 4-bedroom penthouses. Luxurious finishing and maximum comfort, as well as views of the Arabian Gulf and the surrounding landscaped gardens."
+   ],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Al Zorah, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.43179667746765%2C55.45961054834981"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/seasidehills/gallery-02.webp",
+     "alt": "Seaside Hills Residence — angled view of the low-rise facade with palm-lined walkway"
+    },
+    {
+     "src": "images/projects/seasidehills/gallery-03.webp",
+     "alt": "Seaside Hills Residence — landscaped path alongside the low-rise facade"
+    },
+    {
+     "src": "images/projects/seasidehills/gallery-04.webp",
+     "alt": "Seaside Hills Residence — landscaped path between residential blocks"
+    },
+    {
+     "src": "images/projects/seasidehills/gallery-05.webp",
+     "alt": "Seaside Hills Residence — waterfront view from across the Al Zorah marina"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "azhagarden",
+   "name": "Azha Garden Residence",
+   "area": "Aamra",
+   "cat": "lives",
+   "viz": false,
+   "thumb": "images/projects/azhagarden.webp",
+   "place": "Aamra, Ajman",
+   "hero": "images/projects/azhagarden/hero.webp",
+   "statement": "Azha Garden Residence is a residential tower featuring a Ground Floor and four levels of dedicated parking.",
+   "prose": [
+    "The development rises across 15 floors of high-quality living space with a built up area of 44,020 sqm, designed to meet the growing demand for modern housing in the region. Residents enjoy premium amenities, including a fully equipped Health Club and a versatile Roof area for recreation and community activities."
+   ],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Aamra, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.3898538637269%2C55.57333113181754"
+    },
+    {
+     "label": "Configuration",
+     "value": "G + 4P + 15 Floors"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/azhagarden/gallery-02.webp",
+     "alt": "Azha Garden Residence — view of the tower from the landscaped pedestrian path"
+    },
+    {
+     "src": "images/projects/azhagarden/gallery-03.webp",
+     "alt": "Azha Garden Residence — tower front elevation with podium parking among neighbouring towers"
+    },
+    {
+     "src": "images/projects/azhagarden/gallery-04.webp",
+     "alt": "Azha Garden Residence — residential corridor interior with lift lobby"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "rosetower",
+   "name": "Rose Tower",
+   "area": "Aamra",
+   "cat": "lives",
+   "viz": false,
+   "thumb": "images/projects/rosetower.webp",
+   "place": "Aamra, Ajman",
+   "hero": "images/projects/rosetower/hero.webp",
+   "statement": "This landmark development features a complex structural design consisting of a Ground Floor, six levels of Podium parking, and an expansive 40-floor residential tower with a built up area of 12,250 sqm.",
+   "prose": [
+    "The Health Club level is designed to provide residents with premium recreational facilities and integrated lifestyle amenities."
+   ],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Aamra, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.39159449354905%2C55.57166036915989"
+    },
+    {
+     "label": "Configuration",
+     "value": "G + 6P + Podium + 40 Floors"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/rosetower/gallery-02.webp",
+     "alt": "Rose Tower — marble-floored lobby seating area beside the fire-safety panel wall"
+    },
+    {
+     "src": "images/projects/rosetower/gallery-03.webp",
+     "alt": "Rose Tower — marble-clad lobby interior with seating"
+    },
+    {
+     "src": "images/projects/rosetower/gallery-04.webp",
+     "alt": "Rose Tower — low-angle view of the residential tower among neighbouring high-rises"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "exclusivevillas",
+   "name": "Exclusive Villas",
+   "area": "Al Zorah",
+   "cat": "lives",
+   "viz": false,
+   "thumb": "images/projects/exclusivevillas.webp",
+   "place": "Al Zorah, Ajman",
+   "hero": "images/projects/exclusivevillas/hero.webp",
+   "statement": "Situated within the prestigious Al Zorah development in Ajman, this private luxury beach resort offers a refined gated community experience across a sprawling 16,283 square meter built-up area.",
+   "prose": [
+    "The exclusive enclave features thirty one meticulously designed villas, providing a harmonious blend of coastal serenity and modern sophistication. Designed for those who value privacy and high-end living, this established destination stands as a premier residential retreat in the heart of one of the UAE's most sought-after coastal landscapes."
+   ],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Al Zorah, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.4323394682372%2C55.45875648957467"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/exclusivevillas/gallery-02.webp",
+     "alt": "Exclusive Villas, Al Zorah — rooftop terrace overlooking the sea and landscaped grounds"
+    },
+    {
+     "src": "images/projects/exclusivevillas/gallery-04.webp",
+     "alt": "Exclusive Villas, Al Zorah — landscaped walkway between villas leading toward the beach"
+    },
+    {
+     "src": "images/projects/exclusivevillas/gallery-05.webp",
+     "alt": "Exclusive Villas, Al Zorah — paved pedestrian lane with landscaped hedges and boundary walls"
+    },
+    {
+     "src": "images/projects/exclusivevillas/gallery-06.webp",
+     "alt": "Exclusive Villas, Al Zorah — living room interior with sectional seating"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "emiratescity",
+   "name": "Emirates City D1 Tower",
+   "area": "Emirates City",
+   "cat": "lives",
+   "viz": false,
+   "thumb": "images/projects/emiratescity.webp",
+   "place": "Emirates City, Ajman",
+   "hero": "images/projects/emiratescity/hero.webp",
+   "statement": "Emirates City D1 Towers also known as Lavender towers is a 30-story high building part of the Emirates City layout plan.",
+   "prose": [
+    "Located in Ajman’s most elite residential neighborhoods making it a prime location to reside. The freehold property set strategically between two major highways makes it easily accessible for commuters. The tower consists of G+ 5 Parking+33 Typical Floors and health Club and swimming pool on the top floors. It consists of One bedroom, Two bedroom, Three bedroom and Four-bedroom apartments with different types of arrangements and configurations. The design of the building maximizes its area to provide luxurious and spacious space for the residents."
+   ],
+   "facts": [
+    {
+     "label": "Client",
+     "value": "R Holding"
+    },
+    {
+     "label": "Location",
+     "value": "Emirates City, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.39038136022902%2C55.57141885925437"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/emiratescity/gallery-03.webp",
+     "alt": "Emirates City D1 Tower — roadside view of the tower cluster under construction with tower cranes"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "gfloorpenthouse",
+   "name": "G+8 Floor + Penthouse",
+   "area": "Al Zorah",
+   "cat": "lives",
+   "viz": false,
+   "thumb": "images/projects/gfloorpenthouse.webp",
+   "place": "Al Zorah, Ajman",
+   "hero": "images/projects/gfloorpenthouse/hero.webp",
+   "statement": "This premier residential development in Al Zorah features a modern G+8 floor structure topped with a sophisticated penthouse with a built up area of 3,995 sqm.",
+   "prose": [
+    "Located in the serene Al Zorah community, this building offers a perfect balance of luxury, comfort, and breathtaking views."
+   ],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Al Zorah, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.43637785912871%2C55.491342374048"
+    },
+    {
+     "label": "Configuration",
+     "value": "G + 8 Floors + Penthouse"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/gfloorpenthouse/gallery-02.webp",
+     "alt": "G+8 Floor + Penthouse — tower elevation with stacked balconies and palm trees, Al Zorah"
+    },
+    {
+     "src": "images/projects/gfloorpenthouse/gallery-03.webp",
+     "alt": "G+8 Floor + Penthouse — tower elevation with stacked balconies, Al Zorah"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "greenbuildings",
+   "name": "Green Buildings",
+   "area": "Helio",
+   "cat": "lives",
+   "viz": false,
+   "thumb": "images/projects/greenbuildings.webp",
+   "place": "Helio, Ajman",
+   "hero": "images/projects/greenbuildings/hero.webp",
+   "statement": "This project features a series of five buildings (with built up area 9,383.36 sqm, 12,250 sqm, 6,841 sqm, 7,154 sqm, and 7,030 sqm), each designed with a ground floor dedicated to commercial use and a mezzanine plus two residential floors above.",
+   "prose": [
+    "The ground-level commercial spaces are strategically planned to support a variety of businesses, providing convenient services to the local community. With around 74,000 square feet built up area."
+   ],
+   "facts": [
+    {
+     "label": "Client",
+     "value": "Emirates Properties"
+    },
+    {
+     "label": "Location",
+     "value": "Helio, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.37690376847091%2C55.59183376481257"
+    },
+    {
+     "label": "Configuration",
+     "value": "G + M + 2 Floors"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/greenbuildings/gallery-01.webp",
+     "alt": "Green Buildings — street-level view of the mixed-use retail and office facade"
+    },
+    {
+     "src": "images/projects/greenbuildings/gallery-02.webp",
+     "alt": "Green Buildings — mixed-use retail and residential street frontage"
+    },
+    {
+     "src": "images/projects/greenbuildings/gallery-04.webp",
+     "alt": "Green Buildings — angled street view of the retail-fronted facade"
+    },
+    {
+     "src": "images/projects/greenbuildings/gallery-05.webp",
+     "alt": "Green Buildings — corner block with ground-floor retail units"
+    },
+    {
+     "src": "images/projects/greenbuildings/gallery-06.webp",
+     "alt": "Green Buildings — full street elevation along the main road"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "jeddahheights",
+   "name": "Jeddah Heights",
+   "area": "Jurf 2",
+   "cat": "lives",
+   "viz": false,
+   "thumb": "images/projects/jeddahheights.webp",
+   "place": "Jurf 2, Ajman",
+   "hero": "images/projects/jeddahheights/hero.webp",
+   "statement": "Jeddah Heights located in the city’s finest commercial areas, next to Ajman City center offers invigorating uninterrupted view of the extensive mall and Ajman skyline.",
+   "prose": [
+    "A total of 180 apartments are set to be the center of this landmark development which is positioned to become one of the area’s most sought after addresses in the city. Jeddah Heights comprises of 15 typical floors with one, two and three-bedroom apartments, served by five levels of podium parking and ground floor commercial spaces. The tower strategically uses screens with geometric patterns to protect the parking levels at the same time create a visual treat for the passersby and residents. A sense of balance is created using solid and translucent materials on the facade. The solid materials reflect the exterior environment through the use of neutral and earthy tones. The geometric design gives the building a metropolitan vibe in both massing and elevational treatments."
+   ],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Jurf 2, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.39462590744472%2C55.47457744162221"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/jeddahheights/gallery-02.webp",
+     "alt": "Jeddah Heights — rendered angled view of the tower with ground-floor retail units"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "one-678",
+   "name": "One 678",
+   "area": "Aamra",
+   "cat": "lives",
+   "viz": true,
+   "thumb": "images/projects/one-678.webp",
+   "place": "Aamra, Ajman",
+   "hero": "images/projects/one-678/hero.webp",
+   "statement": "An ultra-tall organic tower in Aamra, Ajman, with a fluid, wave-like silhouette of continuous wraparound balconies.",
+   "prose": [
+    "This tower is located in Aamra, Ajman. The building features a striking, contemporary organic design characterized by a dynamic, fluid silhouette. The tower's form relies on a rhythmic, undulating pattern that mimics natural wave formations, giving the ultra-tall structure a sense of movement and lightness.",
+    "The main body of the tower is defined by continuous, wraparound balconies. Each floor plate's slab edge shifts slightly or curves uniquely, creating a highly textured, self-shading facade. This sinuous rhythm breaks up the massive vertical surface, softening the tower's footprint against the skyline.",
+    "The lower levels form a distinct rectangular base that anchors the tower to its corner plot, using a crisp, geometric language with alternating horizontal bands that transition the scale from the streetscape to the massive tower above.",
+    "The prominent wave-like projecting balconies feature a smooth, matte white architectural concrete finish, maximizing sunlight reflection and providing a stark, clean contrast to the recessed elements."
+   ],
+   "facts": [
+    {
+     "label": "Client",
+     "value": "GJ Properties"
+    },
+    {
+     "label": "Location",
+     "value": "Aamra, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.37833237594181%2C55.58566105011289"
+    },
+    {
+     "label": "Configuration",
+     "value": "2B+G+6P+42F"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/one-678/gallery-02.webp",
+     "alt": "One 678 — rendered dusk cityscape view of the illuminated wave-balcony tower"
+    },
+    {
+     "src": "images/projects/one-678/gallery-03.webp",
+     "alt": "One 678 — rendered wave-balconied tower among the Ajman skyline"
+    },
+    {
+     "src": "images/projects/one-678/gallery-04.webp",
+     "alt": "One 678 — rendered twilight view of the twin-peaked wraparound-balcony tower"
+    },
+    {
+     "src": "images/projects/one-678/gallery-05.webp",
+     "alt": "One 678 — rendered front elevation showing the full wave-balcony facade"
+    },
+    {
+     "src": "images/projects/one-678/gallery-06.webp",
+     "alt": "One 678 — rendered night view of the illuminated wave facade"
+    },
+    {
+     "src": "images/projects/one-678/gallery-07.webp",
+     "alt": "One 678 — rendered low-angle view looking up the wave-balcony facade"
+    },
+    {
+     "src": "images/projects/one-678/gallery-08.webp",
+     "alt": "One 678 — rendered corner view of the tapering wave-balcony crown"
+    }
+   ],
+   "note": "Visualisations."
+  },
+  {
+   "slug": "bluebell-residence",
+   "name": "Bluebell Residence",
+   "area": "Aamra",
+   "cat": "lives",
+   "viz": true,
+   "thumb": "images/projects/bluebell-residence.webp",
+   "place": "Aamra, Ajman",
+   "hero": "images/projects/bluebell-residence/hero.webp",
+   "statement": "A landmark high-rise residential development in Al Aamra, Ajman, combining modern urban living with architectural elegance.",
+   "prose": [
+    "Set in the rapidly developing community of Al Aamra, Ajman, Bluebell Residence is a contemporary high-rise residential development designed to provide modern urban living with exceptional comfort, functionality, and architectural elegance. Developed for GJ Properties, the project reflects a commitment to quality construction, efficient planning, and an enhanced residential lifestyle.",
+    "The development features a striking modern façade with a balanced composition of glass, textured cladding, and warm neutral finishes that create a distinctive identity within Ajman's growing skyline. The podium incorporates an elegant architectural screen, providing both aesthetic appeal and practical shading while accommodating ample parking facilities.",
+    "Currently under construction, Bluebell Residence has been thoughtfully planned to meet the demands of today's residents by combining spacious living environments with premium amenities. The project consists of a Ground Floor, six podium parking levels, twenty typical residential floors, a dedicated health club floor, and a roof level, offering residents a complete and convenient lifestyle within a single integrated development.",
+    "With a total built-up area of 80,897.97 square meters, the project is designed to maximize space efficiency while ensuring natural lighting, ventilation, and panoramic views of the surrounding cityscape."
+   ],
+   "facts": [
+    {
+     "label": "Client",
+     "value": "GJ Properties"
+    },
+    {
+     "label": "Location",
+     "value": "Aamra, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.38093287647703%2C55.58467410276462"
+    },
+    {
+     "label": "Configuration",
+     "value": "2B+G+6P+42F"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/bluebell-residence/gallery-02.webp",
+     "alt": "Bluebell Residence — rendered full elevation of the tower among the surrounding skyline"
+    },
+    {
+     "src": "images/projects/bluebell-residence/gallery-03.webp",
+     "alt": "Bluebell Residence — rendered street-level view of the perforated podium facade and retail frontage"
+    }
+   ],
+   "note": "Visualisations."
+  },
+  {
+   "slug": "star-giga-tower",
+   "name": "Star Giga Tower",
+   "area": "Emirates City",
+   "cat": "lives",
+   "viz": true,
+   "thumb": "images/projects/star-giga-tower.webp",
+   "place": "Emirates City, Ajman",
+   "hero": "images/projects/star-giga-tower/hero.webp",
+   "statement": "A fluid, ribbon-balconied residential tower in Emirates City with a louvered podium and rooftop amenity deck.",
+   "prose": [
+    "This tower is located in Emirates City, Aamra, Ajman, near Sheikh Mohammed Bin Zayed Road. The tower features a striking, fluid exterior characterized by continuous undulating, ribbon-like balconies. The slab edges curve smoothly inward and outward, shifting slightly across the floors to create a dynamic, ocean-wave or ripple effect across the entire surface.",
+    "The podium uses a dense, rhythmic screen composed of vertical and horizontal architectural louvers, creating a textured, semi-permeable skin that cleverly conceals the internal parking levels while allowing natural ventilation.",
+    "Sitting directly atop the 6th podium level, the elevation steps back slightly to introduce a prominent horizontal band of lush landscaping. The crest of the elevation features prominent, illuminated \"Star Giga\" branding with a star emblem, acting as a glowing architectural landmark visible from a distance against the twilight sky.",
+    "The building includes retail stores and rooftop amenities including a swimming pool, gym, sauna, yoga deck and walking track."
+   ],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Emirates City, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.39031024167173%2C55.57573630469928"
+    },
+    {
+     "label": "Configuration",
+     "value": "G+6P+25F"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/star-giga-tower/gallery-02.webp",
+     "alt": "Star Giga Tower — rendered illuminated front elevation at dusk with louvered podium"
+    }
+   ],
+   "note": "Visualisations."
+  },
+  {
+   "slug": "deca-035",
+   "name": "DECA 035 — Al Zorah Marina Residences",
+   "area": "Al Zorah",
+   "cat": "lives",
+   "viz": true,
+   "thumb": "images/projects/deca-035.webp",
+   "place": "Al Zorah, Ajman",
+   "hero": "images/projects/deca-035/hero.webp",
+   "statement": "A minimalist contemporary waterfront development along the Marina Boardwalk in Al Zorah, opening toward expansive marina views.",
+   "prose": [
+    "This 2B+G+9-floor contemporary waterfront development stands along the Marina Boardwalk in Al Zorah, featuring a minimalist architectural language of soft neutral tones, glass façades, and curved balcony edges that open toward expansive marina views.",
+    "The building integrates modern residential living with active retail frontage, complemented by a central courtyard pool and a gym overlooking the water-inspired amenity space. Designed to blend comfort, lifestyle, and refined coastal aesthetics, the development contributes a modern landmark presence within the growing Al Zorah community."
+   ],
+   "facts": [
+    {
+     "label": "Client",
+     "value": "DECA Properties"
+    },
+    {
+     "label": "Location",
+     "value": "Al Zorah, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.43379481388652%2C55.46995985259898"
+    },
+    {
+     "label": "Configuration",
+     "value": "2B+G+9F"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/deca-035/gallery-02.webp",
+     "alt": "DECA 035 — rendered marina-front facade with balconies and ground-floor cafe terrace"
+    }
+   ],
+   "note": "Visualisations."
+  },
+  {
+   "slug": "azha-park-residences",
+   "name": "Azha Park Residences",
+   "area": "Aamra",
+   "cat": "lives",
+   "viz": true,
+   "thumb": "images/projects/azha-park-residences.webp",
+   "place": "Aamra, Ajman",
+   "hero": "images/projects/azha-park-residences/hero.webp",
+   "statement": "A proposed mixed-use commercial and residential development of four residential towers in the Eastern Sector of Aamra, Ajman.",
+   "prose": [
+    "Azha Park Residences is a proposed mixed-use commercial and residential development located in the Eastern Sector, Aamra, Ajman. The project consists of four residential towers configured as Ground Floor + 3 Parking Levels + Podium Amenities + 12 Typical Floors + Roof.",
+    "The development is thoughtfully planned to provide modern residential units integrated with commercial facilities, multi-level parking, and premium podium amenities. The architectural design focuses on functional efficiency, contemporary aesthetics, and optimised space planning while ensuring compliance with authority regulations and developer requirements.",
+    "The project aims to create a high-quality living environment by combining comfortable residential spaces, well-planned community facilities, and a sustainable approach to modern urban living."
+   ],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Aamra, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.39351169297328%2C55.57557549588582"
+    },
+    {
+     "label": "Configuration",
+     "value": "G+3P+Podium Amenities+12 Typical Floors (4 Towers)+Roof"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/azha-park-residences/gallery-16.webp",
+     "alt": "Azha Park Residences — rendered street-level view of ground-floor retail and cafes beneath the towers"
+    },
+    {
+     "src": "images/projects/azha-park-residences/gallery-12.webp",
+     "alt": "Azha Park Residences — rendered lobby interior with reception desk and seating area"
+    },
+    {
+     "src": "images/projects/azha-park-residences/gallery-13.webp",
+     "alt": "Azha Park Residences — rendered multi-purpose hall with patterned carpet and wall screens"
+    }
+   ],
+   "note": "Visualisations."
+  },
+  {
+   "slug": "zamzam-tower",
+   "name": "Zamzam Tower",
+   "area": "Aalia",
+   "cat": "lives",
+   "viz": false,
+   "thumb": "images/projects/zamzam-tower.webp",
+   "place": "Aalia, Ajman",
+   "hero": "images/projects/zamzam-tower/hero.webp",
+   "statement": "A high-contrast urban tower in Global City, Aalia, Ajman, anchored by gold vertical fins and a glazed corner bay.",
+   "prose": [
+    "Zamzam Tower is a G+6P+15F+Health Club+Helipad residential building in Global City, Aalia, Ajman, near Sheikh Mohammed Bin Zayed Road, developed for Zam Zam Brothers with an expected completion of 2029.",
+    "The building exhibits a contemporary, high-contrast urban design that balances strong vertical geometry with soft, rounded corner elements. The lower levels form a massive, grounding podium clad in dark, vertical textures, punctuated by sharp, full-height vertical gold fins that visually anchor the tower and draw the eye upward. The ground floor is dedicated to pedestrian-friendly retail spaces with continuous glazing.",
+    "The most defining architectural feature is the prominent, semi-circular glazed bay on the corner, running continuously up the entire height of the building — softening the sharp edges of the intersection and acting as a transparent, glowing beacon.",
+    "The building terminates with an elegant, curved canopy and parapet finished in a signature mustard-yellow, echoing the rounded corner of the tower and framing the illuminated \"Zamzam Tower\" signage on the roof parapet walls."
+   ],
+   "facts": [
+    {
+     "label": "Client",
+     "value": "Zam Zam Brothers"
+    },
+    {
+     "label": "Location",
+     "value": "Aalia, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.38984286028829%2C55.56838461119354"
+    },
+    {
+     "label": "Configuration",
+     "value": "G+6P+15F+Health Club+Helipad"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/zamzam-tower/gallery-02.webp",
+     "alt": "Zamzam Tower — rendered day view of the gold-finned facade with ground-floor retail"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "sealine",
+   "name": "Sealine Residences",
+   "area": "Al Zorah",
+   "cat": "lives",
+   "viz": false,
+   "thumb": "images/projects/sealine.webp",
+   "place": "Al Zorah, Ajman",
+   "hero": "images/projects/sealine/hero.webp",
+   "statement": "Currently rising in the heart of Al Zorah, Ajman, Sealine Residence is an upcoming architectural landmark located within Row 5 of the prestigious Beach Village Development.",
+   "prose": [
+    "This sophisticated project spans over 28,000 square meters of meticulously planned built-up area, soaring nine floors above versatile lower ground levels. Once complete, the development will feature 99 exclusive apartments distributed across four distinct residential blocks, harmoniously integrated with over 500 square meters of premium commercial retail space. Designed to blend serene coastal beauty with modern urban convenience, Sealine Residence is set to redefine the skyline of Al Zorah."
+   ],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Al Zorah, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.4384053990542%2C55.46666593108006"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/sealine/gallery-02.webp",
+     "alt": "Sealine Residences — concrete frame under construction with tower crane, Al Zorah"
+    },
+    {
+     "src": "images/projects/sealine/gallery-03.webp",
+     "alt": "Sealine Residences — construction in progress at Al Zorah City, with the Proarc site board"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "gateway",
+   "name": "Gateway Residences",
+   "area": "Marina & Creek",
+   "cat": "lives",
+   "viz": false,
+   "thumb": "images/projects/gateway.webp",
+   "place": "Marina & Creek, Ajman",
+   "hero": "images/projects/gateway/hero.webp",
+   "statement": "Currently under construction between the Marina and the Creek, Gateway apartment building is set to redefine waterfront living in Ajman.",
+   "prose": [
+    "This G+8Floor residential landmark will offer a curated selection of studios and spacious apartments, capped by exclusive three-bedroom duplexes featuring private gardens."
+   ],
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Marina & Creek, Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.43584939379195%2C55.47353619755852"
+    },
+    {
+     "label": "Configuration",
+     "value": "G + 8 Floors"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/gateway/gallery-02.webp",
+     "alt": "Gateway Residences — construction in progress beside the waterway, with tower cranes"
+    },
+    {
+     "src": "images/projects/gateway/gallery-03.webp",
+     "alt": "Gateway Residences — construction in progress with tower cranes"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "slug": "alghalamosque",
+   "name": "Al Ghala Mosque",
+   "area": "Ajman",
+   "cat": "prays",
+   "viz": false,
+   "thumb": "images/projects/alghalamosque.webp",
+   "place": "Ajman",
+   "hero": "images/projects/alghalamosque/hero.webp",
+   "statement": "Located in Al-Jurf this mosque takes inspiration from the traditional forms and elements of Islamic architecture, where colonnades and arches dominate creating a pleasing form.",
+   "prose": [
+    "The structure uses natural and neutral color tones which is reflective of its exterior environment. This G+ mezzanine mosque located at the junction of a busy area creates a focal point for all worshippers to meet."
+   ],
+   "facts": [
+    {
+     "label": "Client",
+     "value": "Ministry of Awqaf and Islamic Affairs"
+    },
+    {
+     "label": "Location",
+     "value": "Ajman",
+     "map": "https://www.google.com/maps/search/?api=1&query=25.39808076148535%2C55.50501337403686"
+    }
+   ],
+   "gallery": [
+    {
+     "src": "images/projects/alghalamosque/gallery-01.webp",
+     "alt": "Al Ghala Mosque — minaret and green-tiled domed roofline against a clear sky"
+    },
+    {
+     "src": "images/projects/alghalamosque/gallery-02.webp",
+     "alt": "Al Ghala Mosque — minaret and domed roofline with turquoise tile trim at sunset"
+    },
+    {
+     "src": "images/projects/alghalamosque/gallery-04.webp",
+     "alt": "Al Ghala Mosque — main entrance archway beneath the minaret and green dome"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}
